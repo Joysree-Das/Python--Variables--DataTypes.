@@ -27,7 +27,7 @@ print("The area is: ", area)
 
 
 #. Take a user's birth year and calculate their approximate age.
-birthYear = int(input("Enter current year: "))
+birthYear = int(input("Enter birth year: "))
 currentYear = int(input("Enter current year: "))
 yourAge = currentYear-birthYear
 print("Your age is: ", yourAge)
